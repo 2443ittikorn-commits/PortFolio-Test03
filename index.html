@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Modern Portfolio</title>
+    
+    <style>
+        /* --- 1. การตั้งค่าพื้นฐาน (Base & Reset) --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg-dark: #1a1a2e;       /* พื้นหลังสีหลัก (Dark) */
+            --text-light: #f0f0f5;    /* ข้อความสีหลัก (Light) */
+            --accent-blue: #00aaff;   /* สีเน้น (Modern Blue) */
+            --card-bg: #2b2b45;       /* พื้นหลังการ์ด */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* ฟอนต์ที่ดูสะอาดตา */
+            line-height: 1.6;
+            color: var(--text-light);
+            background-color: var(--bg-dark);
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        a {
+            color: var(--accent-blue);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: #4dc2ff;
+        }
+
+        /* --- 2. ส่วน Header & Navigation --- */
+        header {
+            background: var(--bg-dark);
+            padding: 20px 0;
+            border-bottom: 1px solid var(--card-bg);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5em;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: var(--accent-blue);
+        }
+
+        nav ul {
+            list-style: none;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin-left: 30px;
+        }
+
+        nav a {
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        /* --- 3. ส่วน Hero (ส่วนแรกสุด) --- */
+        #hero {
+            padding: 100px 0;
+            text-align: center;
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            color: var(--text-light);
+        }
+
+        #hero p {
+            font-size: 1.5em;
+            color: #a0a0b5;
+            margin-bottom: 30px;
+        }
+
+            color: var(--bg-dark); /* ใช้สีเข้มเพื่อให้ตัดกัน */
+        }
+
+        .cta-button:hover {
+        /* --- 4. ส่วน Projects --- */
+        section {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 2.5em;
+            margin-bottom: 50px;
+            color: var(--accent-blue);
+            letter-spacing: 1px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: left;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 170, 255, 0.1);
+        }
+
+        .project-card h3 {
+            color: var(--accent-blue);
+            margin-bottom: 15px;
+        }
+
+        /* --- 5. ส่วน About & Skills --- */
+        #about {
+            background: var(--card-bg);
+        }
+        
+        .skills-list {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .skills-list li {
+            background: var(--bg-dark);
+            padding: 8px 15px;
+            margin: 5px 10px;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+
+        /* --- 6. ส่วน Contact --- */
+        #contact p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        .contact-link {
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        .social-links {
+            margin-top: 30px;
+        }
+        
+        .social-links a {
+            margin: 0 15px;
+            font-size: 1.1em;
+        }
+
+        /* --- 7. Footer --- */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background: #111122;
+            font-size: 0.9em;
+            color: #a0a0b5;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#hero" class="logo">Ittikorn Kajohnklinmala</a>
+                <ul>
+                    <li><a href="#projects">portFolio</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <p class="tagline">INNOVATIVE DIGITAL EXPERIENCES</p>
+            <h1> Hello Worlds I Try to Build and Design Modern Web Applications. </h1>
+            <a href="#projects" class="cta-button">VIEW PROJECTS</a>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>FEATURED WORK</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>PROJECT PM.25</h3>
+                    <p>IOT project DAtabase Macine learning and predict model on data and make Dashbord</p>
+                    <a href="#" target="_blank">View Case Study &rarr;</a>
+                </div>
+                <div class="project-card">
+                    <h3>PROJECT BETA</h3>
+                    <p>A sleek e-commerce platform with a focus on fast performance.</p>
+                    <a href="#" target="_blank">View Case Study &rarr;</a>
+                </div>
+                <div class="project-card">
+                    <h3>PROJECT GAMMA</h3>
+                    <p>Data visualization dashboard utilizing D3.js and a public API.</p>
+                    <a href="#" target="_blank">View Case Study &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>ABOUT ME</h2>
+            <p>Passionate front-end developer with a focus on performance, accessibility, and clean UI/UX design.</p>
+            <ul class="skills-list">
+                <li>HTML5 & CSS3</li>
+                <li>JavaScript (ES6+)</li>
+                <li>React & Vue</li>
+                <li>Figma</li>
+                <li>Git/GitHub</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>GET IN TOUCH</h2>
+            <p>Ready to start a project? I'm currently available for freelance work and new opportunities.</p>
+            <a href="mailto:your.email@example.com" class="contact-link">your.email@example.com</a>
+            <p class="social-links">
+                <a href="#">LinkedIn</a> | <a href="#">GitHub</a> | <a href="#">Twitter</a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Alexander Davis. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>            background: #4dc2ff;
+        }
+
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        .cta-button {
+            padding: 12px 30px;
+            background: var(--accent-blue);
+
